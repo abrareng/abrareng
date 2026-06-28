@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there 👋, I'm Taseen Abrar Hossain
 
-<!--
-**abrareng/abrareng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Network Support Engineer | NOC Engineer
 
-Here are some ideas to get you started:
+I am a Network Support Engineer with 3+ years of experience in Network Operations Center (NOC) and IT Infrastructure Support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Skills
+
+- Networking
+- TCP/IP
+- GPON
+- PPPoE
+- MikroTik (Learning)
+- Windows
+- Ubuntu Linux
+- Zabbix
+- CCTV
+- IP Telephony
+
+### 🌱 Currently Learning
+
+- MikroTik MTCNA
+- Windows Server
+- Linux Administration
+- Network Automation
+
+### 🎯 Career Goal
+
+To become a Remote Network Support Engineer and work with global teams.
+
+---
+
+📍 Bangladesh
